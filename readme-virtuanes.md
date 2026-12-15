@@ -104,9 +104,10 @@ Their Western versions, Rad Racer (Highway Star) and 3-D WorldRunner (Tobidase D
 
 *VirtuaNES:*
 
-### Unreleased
-- Famicom Disk System games swap disk sides automatically, and two-part games can be joined into one image. See [Swapping disk sides](#swapping-disk-sides).
+### v1.05
 - Stereoscopic 3D for games made for the Famicom 3D System: each eye sees its own picture on the 3D screen. See [Famicom 3D System](#famicom-3d-system-stereoscopic-3d).
+- Famicom Disk System games swap disk sides automatically, and two-part games can be joined into one image. See [Swapping disk sides](#swapping-disk-sides).
+- When a ROM won't load, the message now says why (for example, that the FDS BIOS is missing and where it goes).
 
 ### v1.04
 - Fixed the game's picture freezing after going to the HOME menu and back.

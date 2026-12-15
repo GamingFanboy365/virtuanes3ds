@@ -20,7 +20,7 @@ jobs:
         run: tools/build.sh
 
       - name: Pull Azahar
-        run: docker pull -q linuxserver/azahar:latest
+        run: docker pull -q "$(cat tools/azahar/image.txt)"
 
       # Boots the .3dsx and the installed .cia in Azahar with a small test
       # ROM, and checks that it renders and takes input.
@@ -79,7 +79,7 @@ jobs:
         run: tools/build.sh HWTEST=1
 
       - name: Pull Azahar
-        run: docker pull -q linuxserver/azahar:latest
+        run: docker pull -q "$(cat tools/azahar/image.txt)"
 
       - name: Real-hardware paths in Azahar
         run: tools/azahar/hwpathtest.py

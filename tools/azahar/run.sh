@@ -48,7 +48,10 @@ Example:
 EOF
 }
 
-IMAGE="${AZAHAR_IMAGE:-linuxserver/azahar:latest}"
+# The Azahar image is pinned in image.txt (CI pulls the same one): a new
+# linuxserver/azahar:latest from 2127.1-ls54 on dropped Xvfb and moved azahar
+# off the PATH, which broke every test. Update it on purpose, and run the tests.
+IMAGE="${AZAHAR_IMAGE:-$(cat "$(dirname "$0")/image.txt")}"
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 WORK="$ROOT/.azahar"
 
